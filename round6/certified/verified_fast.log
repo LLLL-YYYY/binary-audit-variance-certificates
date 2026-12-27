@@ -1,0 +1,5 @@
+Certified cutoff fast replay 700 exact count endpoint matches 700 max error 2.220446049250313e-16
+{'N': np.int64(567), 'old': np.float64(0.0058943070000623266), 'fast': np.float64(0.00532003800003622), 'speedup': np.float64(1.1079445297236967), 'endpoint_error': np.float64(0.0)}
+{'N': np.int64(2103), 'old': np.float64(0.02473820299996987), 'fast': np.float64(0.006504884999912974), 'speedup': np.float64(3.8030192694107323), 'endpoint_error': np.float64(0.0)}
+{'N': np.int64(8247), 'old': np.float64(0.19520028400006595), 'fast': np.float64(0.013094578000163892), 'speedup': np.float64(14.906954924215412), 'endpoint_error': np.float64(0.0)}
+{'N': np.int64(32823), 'old': np.float64(3.1945793369998228), 'fast': np.float64(0.05220625100014331), 'speedup': np.float64(61.19151013144103), 'endpoint_error': np.float64(0.0)}

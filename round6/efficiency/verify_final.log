@@ -1,0 +1,4 @@
+integer tail oracle 40249 observation/count/size tuples 80498 inclusive tails max log error 1.7763568394002505e-15
+500 merge oracle max error 0.0 guard stats {'linear_merge': 250, 'fallback_merge': 250}
+500 random frames endpoint error 0 max finite log tail error 7.105427357601002e-15 {'linear_merge': 2000, 'linear_projection': 1000}
+prior profiles 700 max endpoint error 1.1102230246251565e-16 {'linear_merge': 2800, 'linear_projection': 1400}

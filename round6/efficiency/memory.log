@@ -1,0 +1,3 @@
+{"total_N": 131127, "elapsed_sec": 0.2841708319999725, "peak_rss_KiB": 87268, "bounds": [0.3877079159257338, 0.4120661693810384], "stats": {"envelope_merge": 4, "linear_projection": 4, "envelope_certified": 2}}
+{"total_N": 524343, "elapsed_sec": 2.168070033000049, "peak_rss_KiB": 108380, "bounds": [0.3939348660242734, 0.40603766817300696], "stats": {"envelope_merge": 4, "linear_projection": 4, "envelope_certified": 2}}
+{"total_N": 2097207, "elapsed_sec": 8.948414433999915, "peak_rss_KiB": 206252, "bounds": [0.3969789336857364, 0.4030136287333839], "stats": {"envelope_merge": 4, "linear_projection": 4, "envelope_certified": 2}}

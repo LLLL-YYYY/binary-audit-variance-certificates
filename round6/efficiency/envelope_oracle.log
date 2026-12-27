@@ -1,0 +1,2 @@
+800 score bracket oracles {'envelope_merge': 800} max tiny bracket gap 3.1946001399774104e-11
+2000 bracket endpoint oracles max error 0.0 {'envelope_merge': 4000, 'fallback_projection': 4000, 'envelope_certified': 1188, 'envelope_fallback': 812}

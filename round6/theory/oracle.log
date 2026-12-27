@@ -1,0 +1,3 @@
+tail arrays 6552 tail values 129402 mass recurrences values 58500 log-concavity comparisons 168950 monotonic comparisons 122850
+frames 1000 directional projections 2000 merged frontier cells 30312 direct allocations 681358 pointer comparisons upper count 21238 exact threshold ties 1000
+ALL EXACT RATIONAL CHECKS PASSED

@@ -1,0 +1,6 @@
+EESI-style prior parity random frames 300 1.1102230246251565e-16
+128 {'linear': np.float64(0.002034330000014961), 'sorted_same_tails': np.float64(0.0021794530000533996), 'sorted_scipy_tails': np.float64(0.0022687159998895368)} 0.0
+512 {'linear': np.float64(0.0043978270000479824), 'sorted_same_tails': np.float64(0.004582560000017111), 'sorted_scipy_tails': np.float64(0.01754380400006994)} 1.1102230246251565e-16
+2048 {'linear': np.float64(0.012590064000050916), 'sorted_same_tails': np.float64(0.013985520000005636), 'sorted_scipy_tails': np.float64(0.17936196499999824)} 5.551115123125783e-17
+8192 {'linear': np.float64(0.05652955999994447), 'sorted_same_tails': np.float64(0.04379891700000371), 'sorted_scipy_tails': np.float64(3.209979430999965)} 5.551115123125783e-17
+32768 {'linear': np.float64(0.2532836170000792), 'sorted_same_tails': np.float64(0.1966931960000693)} 5.551115123125783e-17
