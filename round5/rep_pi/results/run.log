@@ -1,0 +1,59 @@
+0 551
+1 589
+2 627
+3 665
+4 703
+5 741
+6 779
+7 817
+8 855
+9 893
+10 931
+11 969
+12 1007
+13 1045
+14 1083
+15 1121
+16 1159
+17 1197
+18 1235
+19 1273
+20 1311
+21 1349
+22 1387
+23 1425
+24 1463
+25 1501
+26 1539
+27 1577
+28 1615
+29 1653
+            outcome  alpha        method       se       ae     error    width      hit
+  binary-adaptation   0.05    Finite-LOO 0.000746 0.021465  0.000197 0.103999 0.952000
+  binary-adaptation   0.05     Finite-XY 0.001023 0.024925 -0.000590 0.121098 0.948000
+  binary-adaptation   0.05 Finite-plugin 0.000748 0.021488  0.000397 0.103999 0.951333
+  binary-adaptation   0.05           PPI 0.000837 0.022607  0.000105 0.123689 0.976667
+  binary-adaptation   0.05         PPI++ 0.000839 0.022627  0.000058 0.123664 0.976000
+  binary-adaptation   0.05  RePPI-linear 0.000775 0.021939  0.000735 0.120215 0.974667
+  binary-adaptation   0.05       XY-only 0.001023 0.024925 -0.000590 0.134440 0.966000
+  binary-adaptation   0.10    Finite-LOO 0.000746 0.021465  0.000197 0.087279 0.898000
+  binary-adaptation   0.10     Finite-XY 0.001023 0.024925 -0.000590 0.101628 0.900667
+  binary-adaptation   0.10 Finite-plugin 0.000748 0.021488  0.000397 0.087279 0.897333
+  binary-adaptation   0.10           PPI 0.000837 0.022607  0.000105 0.103803 0.936667
+  binary-adaptation   0.10         PPI++ 0.000839 0.022627  0.000058 0.103782 0.936000
+  binary-adaptation   0.10  RePPI-linear 0.000775 0.021939  0.000735 0.100887 0.940000
+  binary-adaptation   0.10       XY-only 0.001023 0.024925 -0.000590 0.112825 0.934000
+original-continuous   0.05    Finite-LOO 0.045818 0.168862 -0.001651 0.834214 0.955333
+original-continuous   0.05     Finite-XY 0.068846 0.206483 -0.008755 1.014398 0.954667
+original-continuous   0.05 Finite-plugin 0.045868 0.168881  0.001053 0.834214 0.954667
+original-continuous   0.05           PPI 0.076136 0.218845  0.007082 1.174526 0.974667
+original-continuous   0.05         PPI++ 0.051871 0.178359 -0.001120 1.002457 0.974667
+original-continuous   0.05  RePPI-linear 0.047537 0.171977  0.003278 0.974809 0.980667
+original-continuous   0.05       XY-only 0.068846 0.206483 -0.008755 1.126191 0.976000
+original-continuous   0.10    Finite-LOO 0.045818 0.168862 -0.001651 0.700095 0.901333
+original-continuous   0.10     Finite-XY 0.068846 0.206483 -0.008755 0.851310 0.907333
+original-continuous   0.10 Finite-plugin 0.045868 0.168881  0.001053 0.700095 0.902000
+original-continuous   0.10           PPI 0.076136 0.218845  0.007082 0.985693 0.928000
+original-continuous   0.10         PPI++ 0.051871 0.178359 -0.001120 0.841289 0.942000
+original-continuous   0.10  RePPI-linear 0.047537 0.171977  0.003278 0.818085 0.948000
+original-continuous   0.10       XY-only 0.068846 0.206483 -0.008755 0.945129 0.942667

@@ -1,0 +1,7 @@
+meva fine {'key': 'meva', 'anchor': 'fusion', 'N': 800, 'stratum_sizes': [351, 449], 'qbar': [0.12393162393162394, 0.8066072754268746], 'frame_hash': 'f12d115bfb439d9ca1d8de7d306736ac9db4ae5e5f245d0082278a7a2cf6dbde', 'budgets': [144, 152, 160, 224, 232, 240], 'allocations': [[57, 87], [60, 92], [63, 97], [88, 136], [92, 140], [95, 145]]} true_rate 0.485
+meva 144 [57, 87] sec 10.32
+meva 152 [60, 92] sec 4.21
+meva 160 [63, 97] sec 4.28
+meva 224 [88, 136] sec 4.92
+meva 232 [92, 140] sec 4.94
+meva 240 [95, 145] sec 4.89

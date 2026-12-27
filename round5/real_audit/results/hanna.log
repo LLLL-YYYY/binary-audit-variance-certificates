@@ -1,0 +1,9 @@
+hanna main {'key': 'hanna', 'anchor': 'Human', 'N': 960, 'stratum_sizes': [9, 951], 'qbar': [0.16666666666666666, 0.9833508587451806], 'frame_hash': '18794e4a8b93af0d06c2bd3675a5d5124589b5f25b9b25cd1c2f75a2e92ba433', 'budgets': [48, 96, 144, 192, 240, 288, 384, 480], 'allocations': [[2, 46], [2, 94], [2, 142], [3, 189], [4, 236], [5, 283], [7, 377], [8, 472]]} true_rate 0.9479166666666666
+hanna 48 [2, 46] sec 5.5
+hanna 96 [2, 94] sec 4.22
+hanna 144 [2, 142] sec 5.22
+hanna 192 [3, 189] sec 5.43
+hanna 240 [4, 236] sec 6.1
+hanna 288 [5, 283] sec 5.93
+hanna 384 [7, 377] sec 5.92
+hanna 480 [8, 472] sec 6.94

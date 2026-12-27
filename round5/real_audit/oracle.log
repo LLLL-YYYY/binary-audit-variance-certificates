@@ -1,0 +1,2 @@
+restricted False designs 42 tail_checks 24398 observations 858 count_configs 2086 max_abs_error 3.3306690738754696e-16 max_noncoverage 1/30 0.03333333333333333
+restricted True designs 49 tail_checks 11026 observations 1334 count_configs 3395 max_abs_error 4.440892098500626e-16 max_noncoverage 2/45 0.044444444444444446

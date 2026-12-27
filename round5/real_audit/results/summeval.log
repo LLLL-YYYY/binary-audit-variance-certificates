@@ -1,0 +1,11 @@
+INELIGIBLE conflicting gold tasks 51
+Traceback (most recent call last):
+  File "/workspace/scratch/5079ba88960a/mbppi_research/round5/real_audit/real_audit.py", line 68, in <module>
+    a=ap.parse_args();run(a.key,a.panel)
+                      ^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/5079ba88960a/mbppi_research/round5/real_audit/real_audit.py", line 45, in run
+    y,q,h,info=load(key,props,outdir);N1=np.array(info['stratum_sizes']);N=len(y);mu=y.mean();qbar=tuple(info['qbar'])
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/5079ba88960a/mbppi_research/round5/real_audit/real_audit.py", line 40, in load
+    raise ValueError('Frozen protocol excludes inconsistent gold labels')
+ValueError: Frozen protocol excludes inconsistent gold labels

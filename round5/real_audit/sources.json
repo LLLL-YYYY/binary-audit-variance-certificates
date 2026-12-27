@@ -1,0 +1,5 @@
+{
+  "summeval":{"revision":"1197fafc5cbaf29e686001eb232fa3f11cc66cf3","sha256":"b0c72b46dd0830e96ccec53ed4f2283a93517ddbda9457283616263923c279b6","bytes":329063},
+  "hanna":{"revision":"a76b760414cc91ee19a7dfcc198dafbcf1c43e26","sha256":"f02a8f10e8f71c67c3a64cb4aa86b5db52b0bebaa39f29141d8a58ab67bfe16f","bytes":307756},
+  "meva":{"revision":"d1bc6c1c724d4e56028eb20a2186045765e1d1f3","sha256":"632c9e9deb1c7541f3f617e6cf97d4d0b9b0621f44dcd828020d028cbd59b280","bytes":123678}
+}

@@ -1,0 +1,48 @@
+     control  relative_width_reduction  wins  families    p_raw  paired_mean_difference     ci_lo     ci_hi  p_holm_primary
+      fisher                  0.098990    11        11 0.000488               -0.058055 -0.069941 -0.046734        0.000977
+predictive_e                  0.034773     7        11 0.103027               -0.019036 -0.048024  0.015815        0.103027
+  bonferroni                  0.246452    11        11 0.000488               -0.172821 -0.205431 -0.139837             NaN
+ directional                  0.020772    10        11 0.004883               -0.011209 -0.020497 -0.003497             NaN
+   f               method    width  hit          n
+0.10           bonferroni 1.021138  1.0  50.000000
+0.10          directional 0.820892  1.0  50.000000
+0.10               fisher 0.879052  1.0  50.000000
+0.10         predictive_e 0.769051  1.0  50.000000
+0.10 weighted_directional 0.816686  1.0  50.000000
+0.15           bonferroni 0.820121  1.0  74.354545
+0.15          directional 0.641318  1.0  74.354545
+0.15               fisher 0.694086  1.0  74.354545
+0.15         predictive_e 0.628484  1.0  74.354545
+0.15 weighted_directional 0.632032  1.0  74.354545
+0.20           bonferroni 0.701239  1.0  98.027273
+0.20          directional 0.539627  1.0  98.027273
+0.20               fisher 0.586472  1.0  98.027273
+0.20         predictive_e 0.547454  1.0  98.027273
+0.20 weighted_directional 0.528417  1.0  98.027273
+0.25           bonferroni 0.607895  1.0 122.081818
+0.25          directional 0.462738  1.0 122.081818
+0.25               fisher 0.504850  1.0 122.081818
+0.25         predictive_e 0.484629  1.0 122.081818
+0.25 weighted_directional 0.451045  1.0 122.081818
+0.30           bonferroni 0.528797  1.0 146.554545
+0.30          directional 0.400549  1.0 146.554545
+0.30               fisher 0.438308  1.0 146.554545
+0.30         predictive_e 0.431177  1.0 146.554545
+0.30 weighted_directional 0.388878  1.0 146.554545
+Polite matched original records: 750 unique audit draws 150
+ budget_index    n               method    width  hit
+            0  551           bonferroni 0.400844 1.00
+            0  551          directional 0.216884 1.00
+            0  551               fisher 0.255671 1.00
+            0  551         predictive_e 0.381178 1.00
+            0  551 weighted_directional 0.211826 1.00
+           14 1083           bonferroni 0.268542 1.00
+           14 1083          directional 0.142802 0.98
+           14 1083               fisher 0.168990 1.00
+           14 1083         predictive_e 0.272367 1.00
+           14 1083 weighted_directional 0.139483 0.98
+           29 1653           bonferroni 0.201731 1.00
+           29 1653          directional 0.106789 1.00
+           29 1653               fisher 0.126545 1.00
+           29 1653         predictive_e 0.213435 1.00
+           29 1653 weighted_directional 0.104280 1.00

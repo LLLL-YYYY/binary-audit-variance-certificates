@@ -1,0 +1,9 @@
+meva main {'key': 'meva', 'anchor': 'fusion', 'N': 800, 'stratum_sizes': [351, 449], 'qbar': [0.12393162393162394, 0.8066072754268746], 'frame_hash': 'f12d115bfb439d9ca1d8de7d306736ac9db4ae5e5f245d0082278a7a2cf6dbde', 'budgets': [40, 80, 120, 160, 200, 240, 320, 400], 'allocations': [[16, 24], [32, 48], [47, 73], [63, 97], [79, 121], [95, 145], [126, 194], [158, 242]]} true_rate 0.485
+meva 40 [16, 24] sec 11.18
+meva 80 [32, 48] sec 9.1
+meva 120 [47, 73] sec 14.09
+meva 160 [63, 97] sec 13.91
+meva 200 [79, 121] sec 5.54
+meva 240 [95, 145] sec 4.04
+meva 320 [126, 194] sec 4.36
+meva 400 [158, 242] sec 4.66

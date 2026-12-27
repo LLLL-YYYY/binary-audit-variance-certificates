@@ -1,0 +1,34 @@
+forest 100
+forest 200
+forest 300
+forest 400
+forest 500
+forest 600
+forest 700
+forest 800
+forest 900
+forest 1000
+galaxies 100
+galaxies 200
+galaxies 300
+galaxies 400
+galaxies 500
+galaxies 600
+galaxies 700
+galaxies 800
+galaxies 900
+galaxies 1000
+                           se        ae      bias
+source   method                                  
+forest   Classical   0.000291  0.012213  0.000066
+         LOO-linear  0.000207  0.010296  0.000049
+         LOO-power   0.000212  0.010419  0.000255
+         LOO-spline  0.000206  0.010254  0.000037
+         PPI         0.000223  0.011095 -0.000030
+         PPI++       0.000213  0.010462 -0.000745
+galaxies Classical   0.000528  0.016916  0.001403
+         LOO-linear  0.000237  0.011273  0.000257
+         LOO-power   0.000239  0.011321  0.000368
+         LOO-spline  0.000238  0.011331  0.000190
+         PPI         0.000241  0.011312  0.000224
+         PPI++       0.000240  0.011348 -0.000421
