@@ -1,0 +1,14 @@
+{
+  "cases": 660,
+  "datasets": 11,
+  "strict": 654,
+  "fiber_checks": 31556,
+  "unique_audit_ids": true,
+  "duplicate_keys": 0,
+  "interval_hits": {
+    "welch": 590,
+    "fisher": 660,
+    "bonferroni": 660,
+    "predictive_e": 660
+  }
+}

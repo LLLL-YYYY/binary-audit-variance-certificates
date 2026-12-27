@@ -1,0 +1,10 @@
+{
+  "cases": 660,
+  "records": 29700,
+  "sources": 11,
+  "old_records": 3960,
+  "duplicate_keys": 0,
+  "same_target_and_budget": true,
+  "unique_audit_ids": true,
+  "guard_violations_inside_region": 0
+}

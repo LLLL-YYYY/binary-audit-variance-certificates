@@ -1,0 +1,108 @@
+{
+  "spam": {
+    "url": "https://archive.ics.uci.edu/static/public/94/spambase.zip",
+    "sha256": "813ac1df8effac70463c09c9c4b11e8803eefcab54771af66150852bcdcd1636",
+    "bytes": 125537,
+    "files": [
+      "spambase.DOCUMENTATION",
+      "spambase.data",
+      "spambase.names"
+    ]
+  },
+  "magic": {
+    "url": "https://archive.ics.uci.edu/static/public/159/magic+gamma+telescope.zip",
+    "sha256": "252e0a78333c108d0ea54537b61154aa781e95a15675e65ddf9b76993617191d",
+    "bytes": 646639,
+    "files": [
+      "magic04.data",
+      "magic04.names"
+    ]
+  },
+  "shoppers": {
+    "url": "https://archive.ics.uci.edu/static/public/468/online+shoppers+purchasing+intention+dataset.zip",
+    "sha256": "2972e6184d3ad7beaaa831d9fc2b059dc3ee29df69d1ec593c466a5cd8485d14",
+    "bytes": 1072219,
+    "files": [
+      "online_shoppers_intention.csv"
+    ]
+  },
+  "ionosphere": {
+    "url": "https://archive.ics.uci.edu/static/public/52/ionosphere.zip",
+    "sha256": "4d218ece62756c99659011a13052d06464f13cb2b3d0410ce2aef16de1403860",
+    "bytes": 29983,
+    "files": [
+      "Index",
+      "ionosphere.data",
+      "ionosphere.names"
+    ]
+  },
+  "sonar": {
+    "url": "https://archive.ics.uci.edu/static/public/151/connectionist+bench+sonar+mines+vs+rocks.zip",
+    "sha256": "088b0b6813fb5ab84736bc2a1e3d6bb886e317520d2f2c04152e2ed65af7a18d",
+    "bytes": 65413,
+    "files": [
+      "sonar.all-data",
+      "sonar.mines",
+      "sonar.rocks",
+      "Index",
+      "sonar.names"
+    ]
+  },
+  "occupancy": {
+    "url": "https://archive.ics.uci.edu/static/public/357/occupancy+detection.zip",
+    "sha256": "4ae3f46aa98eedff564a9f6924d1635173e2fd2c816004342a9be93076d3a81a",
+    "bytes": 335713,
+    "files": [
+      "datatest.txt",
+      "datatest2.txt",
+      "datatraining.txt"
+    ]
+  },
+  "australian": {
+    "url": "https://archive.ics.uci.edu/static/public/143/statlog+australian+credit+approval.zip",
+    "sha256": "f0bd9cd9b1d133cb20456b8953e1f8139fd30ed2b3f66da540db75136f1e9e0b",
+    "bytes": 10047,
+    "files": [
+      "australian.doc",
+      "australian.dat",
+      "Index"
+    ]
+  },
+  "german": {
+    "url": "https://archive.ics.uci.edu/static/public/144/statlog+german+credit+data.zip",
+    "sha256": "e12d9d5def6845c0622634a1cd2ab87fa470668c4298f1ec52a4e403376a435b",
+    "bytes": 29607,
+    "files": [
+      "german.data",
+      "german.data-numeric",
+      "german.doc",
+      "Index"
+    ]
+  },
+  "blood": {
+    "url": "https://archive.ics.uci.edu/static/public/176/blood+transfusion+service+center.zip",
+    "sha256": "95c39e2e05972bdc8a9c6fe521184cc8284578885d5b3e0c553d3f7dd9543221",
+    "bytes": 3938,
+    "files": [
+      "transfusion.data",
+      "transfusion.names"
+    ]
+  },
+  "banknote": {
+    "url": "https://archive.ics.uci.edu/static/public/267/banknote+authentication.zip",
+    "sha256": "1e2acd9a2085fadf3d8145c12d3d22af853320d52294a6590c2eaf75fdc05227",
+    "bytes": 46562,
+    "files": [
+      "data_banknote_authentication.txt"
+    ]
+  },
+  "rice": {
+    "url": "https://archive.ics.uci.edu/static/public/545/rice+cammeo+and+osmancik.zip",
+    "sha256": "fe94e42046b829de21b92b0ffb6a22774fde021328cae799faa802a14e8dbed9",
+    "bytes": 171738,
+    "files": [
+      "Citation_Request.txt",
+      "Rice_Cammeo_Osmancik.arff"
+    ]
+  }
+}

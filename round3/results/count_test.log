@@ -1,0 +1,2 @@
+{'exhaustive_scores': 235376, 'max_error': np.float64(4.996003610813204e-16), 'max_count_noncoverage': np.float64(0.0101010101010101)}
+{'exhaustive_scores_with_bin_checks': 425832, 'max_error': np.float64(4.996003610813204e-16)}

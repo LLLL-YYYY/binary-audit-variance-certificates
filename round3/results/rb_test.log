@@ -1,0 +1,1 @@
+{'paths': 600, 'truth': -0.2, 'baseline_variance': 0.02082592894935752, 'RB_variance': 0.019906179264298312, 'variance_gain': 0.0009197496850592089, 'lower_bound': 0.0006713070462753002, 'rational_identity': True}

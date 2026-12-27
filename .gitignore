@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+data/*.zip
+round4/original_data/

@@ -1,0 +1,126 @@
+{
+  "mushroom": {
+    "url": "https://archive.ics.uci.edu/static/public/73/mushroom.zip",
+    "sha256": "face32f32647e0d939f6233f36dd30dd5d619ae9f3f9b8e10bea4ac7e1f60b1a",
+    "bytes": 141318,
+    "files": [
+      "Index",
+      "README",
+      "agaricus-lepiota.data",
+      "agaricus-lepiota.names",
+      "expanded.Z"
+    ]
+  },
+  "car": {
+    "url": "https://archive.ics.uci.edu/static/public/19/car+evaluation.zip",
+    "sha256": "1559d51dcf327f4f8c71b711ceed7fd95a382fc8d8e1998667f4f23b82860403",
+    "bytes": 6342,
+    "files": [
+      "car.c45-names",
+      "car.data",
+      "car.names"
+    ]
+  },
+  "voting": {
+    "url": "https://archive.ics.uci.edu/static/public/105/congressional+voting+records.zip",
+    "sha256": "ffec9d9328f28f151d95d2f8d36fd94ed8d2b0cdd0c9bd284bd8e65031a5e6a6",
+    "bytes": 4318,
+    "files": [
+      "Index",
+      "house-votes-84.data",
+      "house-votes-84.names"
+    ]
+  },
+  "heart": {
+    "url": "https://archive.ics.uci.edu/static/public/45/heart+disease.zip",
+    "sha256": "b17cd273da9ce1caa4710fce80227ea454d4dbf9fcbc8e6a9121672751563adc",
+    "bytes": 128894,
+    "files": [
+      "Index",
+      "WARNING",
+      "ask-detrano",
+      "bak",
+      "cleve.mod",
+      "cleveland.data",
+      "costs/",
+      "costs/Index",
+      "costs/heart-disease.README",
+      "costs/heart-disease.cost",
+      "costs/heart-disease.delay",
+      "costs/heart-disease.expense",
+      "costs/heart-disease.group",
+      "heart-disease.names",
+      "hungarian.data",
+      "long-beach-va.data",
+      "new.data",
+      "processed.cleveland.data",
+      "processed.hungarian.data",
+      "processed.switzerland.data",
+      "processed.va.data",
+      "reprocessed.hungarian.data",
+      "switzerland.data"
+    ]
+  },
+  "phishing": {
+    "url": "https://archive.ics.uci.edu/static/public/327/phishing+websites.zip",
+    "sha256": "514f582cb44cba17251baf1d59f64cddff16efa2b644d091ce8d2a1e8d492940",
+    "bytes": 1011184,
+    "files": [
+      ".old.arff",
+      "Training Dataset.arff",
+      "Phishing Websites Features.docx"
+    ]
+  },
+  "htru": {
+    "url": "https://archive.ics.uci.edu/static/public/372/htru2.zip",
+    "sha256": "ba442c076dd22a8952700f26e38499fc1806037dcf7bea0e125e6bfba393f379",
+    "bytes": 1563015,
+    "files": [
+      "HTRU_2.csv",
+      "HTRU_2.arff",
+      "Readme.txt"
+    ]
+  },
+  "churn": {
+    "url": "https://archive.ics.uci.edu/static/public/563/iranian+churn+dataset.zip",
+    "sha256": "696c3a1812267980751f30d19193a1b430ac4ad76172bb089e664c96813ead66",
+    "bytes": 41943,
+    "files": [
+      "Customer Churn.csv"
+    ]
+  },
+  "earlydiabetes": {
+    "url": "https://archive.ics.uci.edu/static/public/529/early+stage+diabetes+risk+prediction+dataset.zip",
+    "sha256": "67594c0f11257688b57493798e70737b7156ba37a2e6ac75507ae3a35221a388",
+    "bytes": 34828,
+    "files": [
+      "diabetes_data_upload.csv"
+    ]
+  },
+  "cervical": {
+    "url": "https://archive.ics.uci.edu/static/public/383/cervical+cancer+risk+factors.zip",
+    "sha256": "d86f38fbb1f4c40c22c240127875d7a83a2f96238f7ed5a388e2277cfb79a742",
+    "bytes": 102221,
+    "files": [
+      "risk_factors_cervical_cancer.csv"
+    ]
+  },
+  "skin": {
+    "url": "https://archive.ics.uci.edu/static/public/229/skin+segmentation.zip",
+    "sha256": "8556117952ed3f23231e8bb10ef5dec037f30f632c71aaf0b5fa16e6493002e7",
+    "bytes": 3400948,
+    "files": [
+      "Skin_NonSkin.txt"
+    ]
+  },
+  "tic": {
+    "url": "https://archive.ics.uci.edu/static/public/101/tic+tac+toe+endgame.zip",
+    "sha256": "c615fcd01bc23ab99daa36bbc30d897d53f7d3e151257880cada888c5451a586",
+    "bytes": 4867,
+    "files": [
+      "Index",
+      "tic-tac-toe.data",
+      "tic-tac-toe.names"
+    ]
+  }
+}
